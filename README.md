@@ -1,0 +1,1 @@
+Crypto Portfolio Dashboard — a React app to track crypto holdings and simulate trading. Fetches live Bitcoin prices via CoinGecko API, shows a 24-hour price chart with Recharts, and supports buy/sell/deposit/withdraw with balance validation. Transactions are managed globally using React Context API.
